@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "funcao": "Analista de Dados",
+        "cpf": "123.456.789-00"
+    },
+    {
+        "id": 2,
+        "funcao": "Engenheiro Computacional",
+        "cpf": "321.654.987-11"
+    },
+    {
+        "id": 3,
+        "funcao": "Desenvolvedor Web",
+        "cpf": "147.258.369-22"
+    },
+    {
+        "id": 4,
+        "funcao": "Designer Gráfico",
+        "cpf": "369.258.147-33"
+    },
+    {
+        "id": 5,
+        "funcao": "Desenvolvedor Mobile",
+        "cpf": "231.564.897-44"
+    }
+]
